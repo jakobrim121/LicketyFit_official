@@ -1,0 +1,52 @@
+{
+  "schema": "seed_muon_stopping_v2",
+  "source_archive_sha256": "2c5c4622912d8b3c99df3ecf704993a01a3f3b38c952a71b8367c40664bba0ba",
+  "table_sha256": "05140ea460e46c84273bcfac68af27df8fe3e39125eb44de21e356d505457665",
+  "particle_mass_mev": 105.6583755,
+  "phase_index": 1.344,
+  "threshold_mev": 52.48287653667107,
+  "primary_normalization": 74484.27063230104,
+  "primary_reference_energy_mev": 304.0,
+  "primary_reference_radius_mm": 1000.0,
+  "primary_regularization_radius_mm": 60.0,
+  "explanation": "Historical seed approximations, retained for numerical equivalence. The final fit uses the separately declared water material.",
+  "arrays": {
+    "kinetic_energy_mev": {
+      "shape": [
+        2948
+      ],
+      "sha256": "08122a20eadbb82f850764622e2a93cadd578ee6b6bccf9ed8284e987f7554ca"
+    },
+    "visible_range_mm": {
+      "shape": [
+        2948
+      ],
+      "sha256": "a77b1d8abc74fdc4c72b01bd3f44bafbdb229fc6b72e755652d689d0139a9c0c"
+    },
+    "stopping_mev_per_mm": {
+      "shape": [
+        2948
+      ],
+      "sha256": "c21a861d1a0e0824600e37664a730b397f118a52dedd90f945abb0f9dff5fef4"
+    },
+    "clock_range_mm": {
+      "shape": [
+        2949
+      ],
+      "sha256": "850cd79c70e6f42562dc1abeea523c479c068eb3ee744796a51cd38c4119d43d"
+    },
+    "clock_ns": {
+      "shape": [
+        2949
+      ],
+      "sha256": "db7b9f8e6a1433828f501b25269d7a6be4ace1d9af15db212433d584a4cd84d0"
+    },
+    "angle_energy_mev": {
+      "shape": [
+        20000
+      ],
+      "sha256": "eee1d137b4b4ff2d83ecfb5bfd053eaec486ea93d5350a7b1a523f8f490d2bc1"
+    }
+  },
+  "cone_angles": "Generated once with the supplied NumPy expression on the active platform; no platform-specific angle table is stored."
+}

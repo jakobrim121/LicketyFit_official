@@ -1,0 +1,237 @@
+{
+  "version": 3,
+  "approximation": "One-module analytic return with incoming/outgoing cosine dependence, ten positive outgoing-angle bins and a mean internal delay. Escape directed behind the entry tangent plane is explicitly omitted, not renormalized forward. No event outcome or residual sets these coefficients.",
+  "rays_per_wavelength": 6912,
+  "source_data": "Analytic optical model only; no event residuals or truth.",
+  "spectral_weight": [
+    0.27108469141649316,
+    0.27284115734153275,
+    0.20530955853131108,
+    0.13125181472294262,
+    0.07447174331221147,
+    0.02722296860887853,
+    0.012974746946707097,
+    0.004843319119923238
+  ],
+  "rows": [
+    {
+      "wavelength_nm": 325.0,
+      "escape": 0.14532589790455508,
+      "capture": 0.2707262282914467,
+      "unknown": 0.0011796670137536108,
+      "delay_ns": 0.3869993398871387,
+      "blacksheet": 0.11249999999999999,
+      "CPU_s": 1.5110099999999997
+    },
+    {
+      "wavelength_nm": 375.0,
+      "escape": 0.1971176921137123,
+      "capture": 0.29685859720512925,
+      "unknown": 0.0012436690741421453,
+      "delay_ns": 0.4164236624493775,
+      "blacksheet": 0.11249999999999999,
+      "CPU_s": 2.022971
+    },
+    {
+      "wavelength_nm": 425.0,
+      "escape": 0.2556076166934949,
+      "capture": 0.307423632987462,
+      "unknown": 0.002023881239631816,
+      "delay_ns": 0.42335563374549706,
+      "blacksheet": 0.14005569055842046,
+      "CPU_s": 2.4535
+    },
+    {
+      "wavelength_nm": 475.0,
+      "escape": 0.2804485580652812,
+      "capture": 0.28734409583673975,
+      "unknown": 0.002294478173448674,
+      "delay_ns": 0.4228511352813076,
+      "blacksheet": 0.14494392751321583,
+      "CPU_s": 2.4982690000000005
+    },
+    {
+      "wavelength_nm": 525.0,
+      "escape": 0.30406127894739937,
+      "capture": 0.25167901509610763,
+      "unknown": 0.0022276535083516507,
+      "delay_ns": 0.43222451580017446,
+      "blacksheet": 0.1375,
+      "CPU_s": 2.516248000000001
+    },
+    {
+      "wavelength_nm": 575.0,
+      "escape": 0.3392787013987591,
+      "capture": 0.182546298902393,
+      "unknown": 0.0025546333942948786,
+      "delay_ns": 0.4446324894754491,
+      "blacksheet": 0.1375,
+      "CPU_s": 2.7502699999999987
+    },
+    {
+      "wavelength_nm": 625.0,
+      "escape": 0.3505167265095454,
+      "capture": 0.15746497385977493,
+      "unknown": 0.002638870384929392,
+      "delay_ns": 0.4417672136566242,
+      "blacksheet": 0.1375,
+      "CPU_s": 2.969785999999999
+    },
+    {
+      "wavelength_nm": 675.0,
+      "escape": 0.3543179156140273,
+      "capture": 0.14514629050965472,
+      "unknown": 0.002709807438119998,
+      "delay_ns": 0.4384691910314468,
+      "blacksheet": 0.1375,
+      "CPU_s": 3.349017
+    }
+  ],
+  "return_to_blacksheet_ratio": 1.7591968558447557,
+  "internal_delay_ns": 0.417387396619461,
+  "source_sha256": {
+    "build_diffuse_response.py": "cfd576745b8404d93a65f301dd2cd2cc29e3335f20e92024ba792f8ca31daed6",
+    "module_trace.cpp": "9d723664c9e1f74d3818e77dbe9cddd04133555b81aa5d34050415dfb43dffb2",
+    "materials.json": "7516148d96349cacf75a271cd47180d742adbcfaad7b9bed296f6203222fc8a1"
+  },
+  "incidence_cosine": [
+    0.0,
+    0.18375321194042835,
+    0.4115766110542092,
+    0.6170011401597257,
+    0.7869622564275865,
+    0.911375166017339,
+    0.9829724091252897,
+    1.0
+  ],
+  "incidence_albedo_ratio": [
+    4.532894264728933,
+    2.320508271077549,
+    1.578903454198822,
+    0.9590858156249309,
+    0.5909158304956408,
+    0.5830563135517329,
+    0.5163296528163565,
+    0.6088531510904955
+  ],
+  "reference_hemisphere_albedo": 0.2206096020772282,
+  "incidence_provenance": {
+    "conditional_albedo_525.json": "bd920c82393db158ac22154ce1d33f9eff84707e2a61e68bc31ae0924fb3d445",
+    "conditional_albedo_375.json": "7ee5ef7c1278aaee2dbdc210b85851c43f9c9e779d77f08ec6c907222102b04f",
+    "conditional_albedo_325.json": "ea062e9fca9438e567d606276f8b2e94c4a505d62b9802cc67f5da5f6efdd548",
+    "conditional_albedo_575.json": "cd78eff3ded4210ec55886a7360a841a39db15434192f4749c829ae33c41e2dd",
+    "conditional_albedo_425.json": "5df2e375244135236a9fe651bdd3c09b6b545b41d96af0cd5c34c0917317d2b2",
+    "conditional_albedo_625.json": "fbeceb433aa4990495d46898aed93b665fabbcf325a25f318b6c22a1c77b4898",
+    "conditional_albedo_675.json": "e1a69e8850b6b5056b4f10da5b91152d46b187467160d7175de7c152b4df476e",
+    "conditional_albedo_475.json": "7dc8df2fe98fba5b8ba0babf55813887bd42db6bce2ac40add5add37f305025a"
+  },
+  "incidence_scope": "Analytic scalar return probability at each incident ray; outgoing Lambertian approximation and fixed internal delay retained. No event residual or photon outcome calibrates these coefficients.",
+  "angular_mode_probability": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.030915249100253096,
+      0.2123695197489873,
+      0.016983575546188207,
+      0.02198082829431892,
+      0.030129913656197167,
+      0.03718509942879541,
+      0.04632559493244084,
+      0.050649257376525654,
+      0.04189890110070517,
+      0.009042974123615152
+    ],
+    [
+      0.022514922144000235,
+      0.028881996951852805,
+      0.048541791687468666,
+      0.05308620344762539,
+      0.099704344362431,
+      0.04367213432444849,
+      0.013173307872035628,
+      0.005167799096692694,
+      0.011962933748448262,
+      0.006596413494233915
+    ],
+    [
+      0.025702152794484217,
+      0.02947906867344679,
+      0.016138301809709356,
+      0.009810142741300798,
+      0.023106347525076093,
+      0.023927749862953103,
+      0.024407922071032484,
+      0.013871047773503755,
+      0.018066717915316853,
+      0.010319266828560016
+    ],
+    [
+      0.0015883426740123155,
+      0.003637937950578252,
+      0.005325145454306836,
+      0.006109804424767508,
+      0.017609230860297094,
+      0.013682803287627348,
+      0.012830816052072034,
+      0.021624935148344106,
+      0.028571159899296712,
+      0.014848551791787264
+    ],
+    [
+      0.00017575958313293882,
+      0.001871093412347902,
+      0.0007952137438035937,
+      0.002325450665994501,
+      0.01491427143177008,
+      0.005290419201568745,
+      0.005408308167985118,
+      0.015076759833056664,
+      0.043886522993460096,
+      0.03814526897685907
+    ],
+    [
+      8.393294616779289e-05,
+      0.0018264311995304897,
+      8.860829053582518e-05,
+      0.0001261780607405141,
+      0.015556029211804386,
+      0.002965028381919902,
+      0.005147160902925699,
+      0.007467733201690668,
+      0.028530999271563655,
+      0.05133407306425681
+    ],
+    [
+      4.7369416850416334e-05,
+      0.0017459463967912042,
+      3.81472645462521e-05,
+      5.123543645844812e-05,
+      0.014222991623087041,
+      0.0032280284745278332,
+      0.005307013992343989,
+      0.005377414569945257,
+      0.032257493519048684,
+      0.07022021204697666
+    ]
+  ],
+  "angular_provenance": {
+    "conditional_angular_325.json": "bf36dabcd22ca8bd411bcdea61ccda409a889fd91bbcc75c79b1fe32e9c763b5",
+    "conditional_angular_375.json": "361820fb12184b9aa25da2f15cf5416e1dde580f05de254c3ea6deee626edb91",
+    "conditional_angular_425.json": "c8e852d6a300a5a27556effde00caea28fc96795962b773dd0929aa3b846b159",
+    "conditional_angular_475.json": "f3befa49ca0adac54db2748cd65ddb5a46a59459a21859e8585dd2274fb9b01f",
+    "conditional_angular_525.json": "1d35e20c5e7d3bfeaf797c1730d15607136eec189dae3003faf3742ec1c36b5b",
+    "conditional_angular_575.json": "37c5d18514ca26672a2ed1f4d5692cca40b9a5b776885f74e16fe81d4b7ead73",
+    "conditional_angular_625.json": "3a0fd39d99a21597a2bb8eb95ec4420721e48d1553c3ccf65ae0734f725345dd",
+    "conditional_angular_675.json": "7147f58bbdb69deb46dbce8801d8f8c77a1e00f05ff9417de224c8fdbf5d532b"
+  }
+}

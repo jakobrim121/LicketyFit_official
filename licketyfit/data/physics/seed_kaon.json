@@ -1,0 +1,12 @@
+{
+  "schema": "seed_particle_stopping_v1",
+  "particle": "kaon",
+  "particle_mass_mev": 493.677,
+  "phase_index": 1.344,
+  "threshold_mev": 245.2203993993279,
+  "primary_normalization": 74484.27063230104,
+  "table_sha256": "930a52c5fe6fb698088dcff6337e4f56547cfce000bb61a5492642ae79d10b05",
+  "source_file": "E_vs_dist_cm_kaon.npy",
+  "source_sha256": "becccf53dcccf8777706fbbfc4e42a995dc4ecbab690145e2d96dda152f437e4",
+  "explanation": "Same species mean-loss curve as the final prediction; common photon normalization."
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "seed_particle_stopping_v1",
+  "particle": "proton",
+  "particle_mass_mev": 938.27208816,
+  "phase_index": 1.344,
+  "threshold_mev": 466.0607162250552,
+  "primary_normalization": 74484.27063230104,
+  "table_sha256": "b363b351356a7816b771e5f6dfde84cf2a81f27f0154454dce35e3130538e981",
+  "source_file": "E_vs_dist_cm_proton.npy",
+  "source_sha256": "1c2ca4a9270b7fb388e60d8bc8cf1237e2482ef2386eed831639ce9cf49a9bab",
+  "explanation": "Same species mean-loss curve as the final prediction; common photon normalization."
+}

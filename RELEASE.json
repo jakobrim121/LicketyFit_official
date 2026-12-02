@@ -1,0 +1,15 @@
+{
+  "name": "LicketyFit",
+  "snapshot": "licketyfit-github-20261201",
+  "supported_detectors": [
+    "IWCD",
+    "WCTE"
+  ],
+  "reader_guide": "docs/fitter-guide.md",
+  "supported_python": "3.11",
+  "batch_results": {
+    "file": "results.json",
+    "schema_version": 1,
+    "mcs_coefficients_default": false
+  }
+}

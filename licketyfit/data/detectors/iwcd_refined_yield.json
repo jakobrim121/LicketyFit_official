@@ -1,0 +1,145 @@
+{
+  "status": "frozen_for_paired_research_screen",
+  "production_ready": false,
+  "reference_scale": 0.0053918275897535655,
+  "scales": {
+    "baseline": 0.005467335655374766,
+    "absorption": 0.0056074266489843224
+  },
+  "ratios": {
+    "baseline": 1.0140041691549435,
+    "absorption": 1.0399862672983968
+  },
+  "training_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    22,
+    25,
+    26,
+    27,
+    29,
+    31
+  ],
+  "training_identities": [
+    {
+      "file": "00000000-0000",
+      "entry": 34
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 98
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 103
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 141
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 159
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 171
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 6
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 55
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 108
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 115
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 207
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 259
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 263
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 265
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 45
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 59
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 108
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 230
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 82
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 125
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 203
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 237
+    }
+  ],
+  "selection_sha256": "42ded227afa2abdeceadf6af80822f84675324fb52583ba855d3a6bc72dc2ce9",
+  "evidence_sha256": {
+    "joint_absorption_calibration_v3_scalar/results.json": "81c01d4b0ab95ef36095c10219e8e6a69b3814a20837932731b55a773b43f191",
+    "joint_absorption_calibration_v3_review/results.json": "ad9cfab926f5444c5d8646614c10b67c87ce02abc868815150b6142b129ac4d1",
+    "evidence/joint_absorption_calibration_v3_mode_support.json": "e832c3b6fac353e198cc5becb0c51274b3314e2c4d7c45e86f482c387f6f3898",
+    "evidence/joint_absorption_calibration_v3_protocol.json": "1ea4f9fc40ce427febaa454c85b205e60e5ce24939e663d87d49d2f5ed2bc8a5"
+  },
+  "acceptance": "Exact detector likelihood/derivatives, separate arithmetic, four-scramble score precision and nested convergence pass. Reoptimized selected local modes remain within0.01 squared Mahalanobis units of an existing t8 proposal centre. Scale frozen before testing reconstruction outcomes.",
+  "limitations": [
+    "Selected field likelihood and score precision are checked; full posterior mode coverage is not proven.",
+    "The selected-field checks explicitly report prior-tail mass and concentrated weights; these do not prove posterior coverage or prior adequacy.",
+    "Review was performed by a separate implementation in the same agent session; no independent human or agent review is claimed.",
+    "One training event below200MeV; near-threshold shape uncalibrated.",
+    "Training event18 remains prior-tail dominated; precision and local proposal coverage are checked, prior/model adequacy is not.",
+    "The shared response reuse optimization has verified parent-code parity; calibration field source law is unchanged.",
+    "Conditional calibration uncertainties exclude physics/model and detector systematics.",
+    "No scale selected using400\u2013700 truth or resolution. No event removal or event-specific calibration."
+  ]
+}

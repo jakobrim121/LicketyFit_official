@@ -1,8 +1,13 @@
-numpy
-numba
-scipy
-uproot
-awkward
-matplotlib
-pandas
-iminuit
+# Numerical versions used for the Linux x86-64, Python 3.11 reference build.
+numpy==1.26.4
+scipy==1.17.1
+numba==0.65.1
+llvmlite==0.47.0
+nlopt==2.6.1
+
+# WCTE ROOT input and simulation truth.
+uproot==5.7.1
+awkward==2.9.0
+
+# Imported by the collaboration's BeamSelection and the standalone event display.
+matplotlib==3.11.1

@@ -1,0 +1,6 @@
+{
+  "particle": "kaon",
+  "source_file": "refined_analytic_delta_table_kaon_n1p344_m493p677_v1.npz",
+  "table_sha256": "0861063f18b3cb96b0923e4450878ddae4e9a0fb9e296efd2205324ede9085df",
+  "explanation": "Unmodified analytic secondary-electron yield table from the supplied best package."
+}

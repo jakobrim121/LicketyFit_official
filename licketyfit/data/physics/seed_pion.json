@@ -1,0 +1,12 @@
+{
+  "schema": "seed_particle_stopping_v1",
+  "particle": "pion",
+  "particle_mass_mev": 139.57039,
+  "phase_index": 1.344,
+  "threshold_mev": 69.32773205986902,
+  "primary_normalization": 74484.27063230104,
+  "table_sha256": "5e013e83c63eccafbf1c1a6a320548e6edcd68bc8891fae9139b1c12b2fc98ba",
+  "source_file": "E_vs_dist_cm_pion.npy",
+  "source_sha256": "460433fc1a0283e10deb0d77faab3bb97c824582eb197a5b7352421c86afe64c",
+  "explanation": "Same species mean-loss curve as the final prediction; common photon normalization."
+}

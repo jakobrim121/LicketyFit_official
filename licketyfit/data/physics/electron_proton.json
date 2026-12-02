@@ -1,0 +1,6 @@
+{
+  "particle": "proton",
+  "source_file": "refined_analytic_delta_table_proton_n1p344_m938p272088_v1.npz",
+  "table_sha256": "ebd41b875a72d09d9e0a1c3203c10859d1a095e4d413279842de2e43a0c8c779",
+  "explanation": "Unmodified analytic secondary-electron yield table from the supplied best package."
+}

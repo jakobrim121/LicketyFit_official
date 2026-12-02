@@ -1,0 +1,32 @@
+{
+  "detector": "IWCD",
+  "native_integration_ns": 64.0,
+  "raman_enabled": false,
+  "WCTE_receiver_or_coating_installed": false,
+  "truth_seed": false,
+  "response_model": "validated IWCD EventResponse",
+  "finite_group_adapter": false,
+  "original_detector_geometry_seed_response_gain_and_optimizer_retained": true,
+  "source_physics": "WCTE native-source arm, with native IWCD Raman activation and aperture",
+  "source_derivative_repair": true,
+  "remaining_physics_limits": [
+    "Native photocathode model remains unverified.",
+    "Legacy direct/wall/electron-water transport approximations remain; no module-return operator installed.",
+    "The existing IWCD aggregate charge/time likelihood is retained for this isolated transfer."
+  ],
+  "receiver_derivative": "Piecewise derivative of unchanged IWCD cap coordinates and four reference-cone iterations.",
+  "receiver_probe": "66700934: both fixed states pass all38; unchanged NLL.",
+  "molecular_direction_step": 6.25e-08,
+  "molecular_probe": "66703190: reducing the one-sided step removes the low-energy direction mismatch without changing likelihood values or evaluation count.",
+  "source_derivatives": "Physical range derivative table and local implicit loss derivative, with exact-source fallback; scored law unchanged",
+  "single_sweep_collision_moments": true,
+  "physical_law_changed": false,
+  "angular_degrees_removed": 0,
+  "source_samples_removed": 0,
+  "joint_collision_moments": true,
+  "broadcast_equal_indices": true,
+  "cache_policy": "One QE-moment entry with owned exact physical-input keys; no rounding or interpolation.",
+  "covariance_only_probes_compute_QE": false,
+  "broadcast_single_collision_moments": true,
+  "broadcast_all_collision_calls": true
+}

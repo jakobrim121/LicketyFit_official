@@ -1,0 +1,38 @@
+{
+  "schema": "explicit_muon_material_range_v1",
+  "name": "geant4_10_7_3_custom_WCSim_Water_mu_minus_CSDA",
+  "table_sha256": "13fd312c847e2e62edced42c730d957e83918e50d8c998230b7e0036a824c321",
+  "material": {
+    "name": "custom_WCSim_Water_hypothesis",
+    "mean_excitation_ev": 68.99841746795269,
+    "electron_molar_density": 0.5549389567147613,
+    "Cbar": 3.3352069990884687,
+    "x0": 0.2,
+    "x1": 2.0,
+    "a": 0.4139528398303927,
+    "m": 3.0,
+    "density_g_cm3": 1.0
+  },
+  "muon_mass_mev": 105.6583755,
+  "electron_mass_mev": 0.51099895,
+  "n_water": 1.344,
+  "threshold_kinetic_energy_mev": 52.48287653667107,
+  "domain_mev": [
+    52.48287653667107,
+    3000.0
+  ],
+  "runtime_source": "immutable interpolation only",
+  "numerical_controls": {
+    "kinetic_grid_step_MeV": 0.05,
+    "threshold_exact": true,
+    "range_integration": "Trapezoid of native unrestricted stopping reciprocal; finalpartialintervaltoexact3000MeV",
+    "source_points": 58952
+  },
+  "source_sha256": "c4b626865f40307bb828baf847c2a9deaf682e9167c6c18c4cf170543fba3109",
+  "production_ready": false,
+  "parameters_fitted": 0,
+  "scope": "Independent G4EmCalculator unrestricted stopping integration. Fixed1.344primary-threshold range coordinate retained. No fitted momentum residual, detector charge, gain, or true event range sets anytablevalue. Exact production Geant4 version is not encoded in original ROOT options; native microscopic closure is checked independently. Complete fitter validation still pending.",
+  "physics_version": "Geant4 10.7.3; FTFP_BERT electronic stopping; native H(1.01)/O(16) water",
+  "source_csv_sha256": "5cb5d8f9cde46175253bf00bf93eec88f45b3e933e4e8349d659e5d16a4b3b10",
+  "source_cc_sha256": "c4b626865f40307bb828baf847c2a9deaf682e9167c6c18c4cf170543fba3109"
+}

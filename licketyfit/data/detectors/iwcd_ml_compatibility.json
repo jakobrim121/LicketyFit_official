@@ -1,0 +1,23 @@
+{
+  "schema": "licketyfit_synthetic_proposal_v1",
+  "weights_sha256": "89c7a809c9cd37ec271c12314ccd6e4fcd8372153bb0c9fa6640bde8d5ca2669",
+  "geometry_sha256": "925267c8613b69004af0512cbedfacb2ad614bc7ed3dcc939bf5982c734a5e97",
+  "scale": 0.0053918275897535655,
+  "response_gain": 1.0044145527814279,
+  "reference_center_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "n_pmt": 6992,
+  "array_sha256": {
+    "P_LOCATIONS": "94706d14bfd0acc997845ece1dc141d13f373875e973bf0668e93b07dad7965e",
+    "PMT_NORMALS": "72fbb3379a383990fe76384f2becb807d2589259154e8de817de0b87170df466"
+  },
+  "n_modes": 8,
+  "n_grid": 41,
+  "training_energy_mev": [
+    75,
+    1000
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "licketyfit_flat_geometry_v1",
+  "detector": "IWCD",
+  "sha256": "2c77c471e7d05f4a2e05882fa34d172d811ce63388a8c4146c6142271d8ba9b6",
+  "source_name": "Geometry/geometry_files/iwcd_mc.geo",
+  "source_sha256": "600e61031eb70dc48fdcd3cf4f8230ff17db8bc0c3f77d47ecb33394d1f76bfd",
+  "placement": "design",
+  "inactive_slots": [],
+  "pmt_count": 6992,
+  "geometry_id_sha256": "925267c8613b69004af0512cbedfacb2ad614bc7ed3dcc939bf5982c734a5e97",
+  "array_order": "module slot, then PMT within module; zero based"
+}

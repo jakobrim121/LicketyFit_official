@@ -1,0 +1,16 @@
+{
+  "schema": "wcte_mpmt_primary_reference_v1",
+  "sha256": "54695a12451b7b0bf844d9f9b72ef681134625f97c98dae56171f32975cacd85",
+  "detector": "WCTE",
+  "pmt_sphere_radius_mm": 53.0,
+  "pmt_glass_cut_mm": 34.597,
+  "provenance": "WCSim v1.12.29 ex-situ/in-situ construction, verified against embedded detector geometry of realistic 200/300/400 MeV beam ROOT files.",
+  "event_truth_used": false,
+  "calibration_scope": "Primary optical receiver reference, preserving selected module and individual-PMT survey displacements.",
+  "source_geometry_sha256": "3de547fd01628566d9f679ad5be0b4f0ff63cedda9b7f22accf6461eefb5b531",
+  "limitations": [
+    "Finite surface uses positive-flux centroid approximation.",
+    "mPMT lens refraction and reflected photocathode paths are not resolved.",
+    "Construction is specific to the tested realistic-beam production."
+  ]
+}

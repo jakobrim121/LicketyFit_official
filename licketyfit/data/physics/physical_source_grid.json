@@ -1,0 +1,32 @@
+{
+  "description": "Native physical source fluctuation closure; local cubic interpolation with direct fallback.",
+  "observations_used": false,
+  "truth_used": false,
+  "mean_source_tabulated": false,
+  "sha256": "a4d56975304886e927c668509ecce1b8ffde578cd33644bbe0a945d2a5d17e93",
+  "shape": [
+    65,
+    129
+  ],
+  "valid_points": 8167,
+  "range_mm": [
+    119.99999999999997,
+    6499.999999999995
+  ],
+  "loss_coordinate": [
+    -2.5,
+    2.5
+  ],
+  "values_order": [
+    "30 coefficients: three fields, two polynomial axes, five angular orders",
+    "log visible second moment V",
+    "six physical azimuth coefficients"
+  ],
+  "generation": "Direct native-source closure solves, research snapshots compact10 (covariance) and compact12 (azimuth); no event input.",
+  "portable_generator": "validation/reproduce/build_physical_grid.py",
+  "regeneration_note": "The generator uses this release's exact_source=True path. Different compiler arithmetic can change final digits; compare physical values, not compressed archive hashes.",
+  "independent_physical_points": 124,
+  "max_absolute_field_error": 3.4830297709009805e-05,
+  "max_relative_amplitude_variance_error": 0.0011391293857914361,
+  "max_absolute_azimuth_error": 1.7129832529994005e-05
+}

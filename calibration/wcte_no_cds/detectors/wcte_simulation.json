@@ -1,0 +1,16 @@
+{
+  "schema": "licketyfit_flat_geometry_v1",
+  "detector": "WCTE",
+  "sha256": "db6b6507fc733d5df2c6f13ff64beb9a4337f5717fbc5c3f0c998ac381fd1e19",
+  "source_name": "Geometry/examples/wcte_bldg157.geo",
+  "source_sha256": "b1399d1643da4d9482214110318af5807fac276ea395a370d8dca47907871b64",
+  "placement": "design",
+  "inactive_slots": [],
+  "pmt_count": 2014,
+  "geometry_id_sha256": null,
+  "array_order": "module slot, then PMT within module; zero based",
+  "wcte_cds": false,
+  "parent_layout_sha256": "839ac332dc7730ec7567ac3756502e1e14b4eda32a4e30b701b04c970041ecee",
+  "atlas_sha256": "155c9cf0374972ac4e640ae9fbe7c40997454a39bf7788b6d0e03b0807ab7ee1",
+  "wcsim_geofile_sha256": "60ead8031a08444ef45032a2c7f4faeb427275f2db36a9ade9d8433103367d4b"
+}

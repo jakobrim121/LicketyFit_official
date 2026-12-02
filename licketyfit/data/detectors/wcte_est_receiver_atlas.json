@@ -1,0 +1,13 @@
+{
+  "geometry_sha256": "fa88c6abbe326b09b8ef2f65e043e1ebc6963002ea18a969e1a362141ce2f53f",
+  "sha256": "93c3e57417778252ffa37ed7c26543675cfa466549102d9096400476fdc2b310",
+  "procedure": "Same grid and receiver kernel as design; all moments rebuilt at survey positions and normals.",
+  "shape": [
+    65,
+    57,
+    65,
+    3,
+    7
+  ],
+  "event_truth_used": false
+}

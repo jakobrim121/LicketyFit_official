@@ -1,0 +1,34 @@
+{
+  "schema": "licketyfit_flat_geometry_v1",
+  "detector": "WCTE",
+  "sha256": "fa88c6abbe326b09b8ef2f65e043e1ebc6963002ea18a969e1a362141ce2f53f",
+  "source_name": "Geometry/examples/wcte_bldg157.geo",
+  "source_sha256": "b1399d1643da4d9482214110318af5807fac276ea395a370d8dca47907871b64",
+  "placement": "est",
+  "inactive_slots": [
+    27,
+    32,
+    45,
+    74,
+    77,
+    79,
+    85,
+    91,
+    99
+  ],
+  "pmt_count": 1843,
+  "geometry_id_sha256": null,
+  "array_order": "module slot, then PMT within module; zero based",
+  "geometry_scope": "Survey PMT positions and normals, module openings and dome exclusions; common nominal tank prism and water reference centre",
+  "inactive_module_design_fallback_slots": [
+    27,
+    32,
+    45,
+    74,
+    77,
+    79,
+    85,
+    91,
+    99
+  ]
+}

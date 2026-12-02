@@ -1,0 +1,6 @@
+{
+  "particle": "pion",
+  "source_file": "refined_analytic_delta_table_pion_n1p344_m139p57039_v1.npz",
+  "table_sha256": "bc18073f3c21b32aed66a905bcf1189e6379b16026330c690c8d7798fd23c439",
+  "explanation": "Unmodified analytic secondary-electron yield table from the supplied best package."
+}

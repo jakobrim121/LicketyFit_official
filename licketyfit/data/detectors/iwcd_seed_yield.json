@@ -1,0 +1,251 @@
+{
+  "schema": "iwcd_absolute_yield_calibration_v1",
+  "detector_kind": "IWCD_MC",
+  "geometry_sha256": "925267c8613b69004af0512cbedfacb2ad614bc7ed3dcc939bf5982c734a5e97",
+  "scale": 0.0053918275897535655,
+  "training_files": [
+    "00000000-0000",
+    "00000000-0001",
+    "00000000-0002",
+    "00000000-0003",
+    "00000000-0004"
+  ],
+  "validation_files": [
+    "00000000-0005",
+    "00000000-0006",
+    "00000000-0007",
+    "00000000-0008",
+    "00000000-0009"
+  ],
+  "calibration_events": [
+    {
+      "file": "00000000-0004",
+      "entry": 125
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 21
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 103
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 155
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 259
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 108
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 186
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 277
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 265
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 34
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 45
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 6
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 141
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 108
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 171
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 237
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 45
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 159
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 192
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 172
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 55
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 82
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 216
+    },
+    {
+      "file": "00000000-0004",
+      "entry": 203
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 259
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 115
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 0
+    },
+    {
+      "file": "00000000-0000",
+      "entry": 98
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 59
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 263
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 40
+    },
+    {
+      "file": "00000000-0001",
+      "entry": 207
+    },
+    {
+      "file": "00000000-0002",
+      "entry": 259
+    },
+    {
+      "file": "00000000-0003",
+      "entry": 230
+    }
+  ],
+  "calibration_truth_used": true,
+  "number_calibration_events": 34,
+  "scope": "Research calibration on first five CCQE files without prompt primary gamma >10 MeV. No validation-file energies, vertices, or directions enter the calibration.",
+  "response": {
+    "spe_response_model": "wcsim_r12199_ski",
+    "first_digit_timing_model": "wcsim_r12199_02",
+    "prompt_peak_search_max_ns": 100.0,
+    "prompt_window_after_peak_ns": 65.71514597737132
+  },
+  "method": "One common scale minimizes the sum of calibrated compound-SPE negative log likelihoods over 34 calibration events. Threshold-censored zero channels and the R12199/SK-I charge response are included; event amplitude is not profiled.",
+  "scale_units": "mean incident photoelectrons per raw optical response unit",
+  "former_charge_scale": 0.005417700781902488,
+  "statistical_relative_error": 0.005214746334667267,
+  "calibration_nll": 67865.65203740723,
+  "calibration_calls": 10,
+  "wall_s": 5.017104184997152,
+  "charge_likelihood": "compound_spe_calibrated",
+  "response_gain": 1.0044145527814279,
+  "response_source_sha256": {
+    "LicketyFit_IWCD/Emitter.py": "c3c1a40698c7b1d1596f76526a6f1e1ea3d10cac93bb6029cc19576294a8a3ab",
+    "LicketyFit_IWCD/PMT.py": "6b6235810392cdaa91f247de13edfe9bbafa4d2a265c4c03a68b043e8d8f4a5a",
+    "LicketyFit_IWCD/photon_scattering_transport.py": "96e5532aa595f1e5510d316258d31cba970cd052b92267fe9af428f1d670732a",
+    "LicketyFit/particle_cherenkov_model.py": "3265a0d85106d078d4aa71c5ff0f79fa57f5f8fe9fa85275833d1a7ec526cb9b",
+    "LicketyFit/photon_scattering_physics.py": "1e1111d7fd14e690132d79567824a7fbb5faac21adf1944aba3aff87f1f3bd12",
+    "LicketyFit/wcsim_charge_response.py": "438b6da2dedc48a4caee3e7272a1d4c8390a6d8a36a67d8bc93fb708d0dde9bd",
+    "tables/E_vs_dist_cm_muon.npy": "28f39059a7bb1f0d62b45c2cd7850c055950dd8fe5674d70dbe2dbde608fa58d",
+    "tables/overall_distances_cm_muon.npy": "7f6d578fdd411a6f7260ae2767e18947b89ff5db18c0abe2d77f2ec37290ffa7",
+    "LicketyFit_IWCD/iwcd_reflection_math.py": "b1e7dfe2ecb8ef9fb45c669b90500030a6ce50a7653a25c6d53aa0af06bdab37",
+    "LicketyFit_IWCD/iwcd_resolved_path.py": "a110f5079cc3d19ee62c23d53ec85aab55355c4beceda263aa59a024af17ccb3",
+    "LicketyFit_IWCD/iwcd_receiver_culling.py": "27e72353457bb2e0f04814d0d71da6a19a8120e115ce626a83c783e717c20038",
+    "LicketyFit_IWCD/iwcd_survival_math.py": "37aada38ef2e2c7f30c278f13f77fbfee0134994a2995d9201b24f57fa2e95c9",
+    "LicketyFit_IWCD/iwcd_charge_bounds.py": "ce625eed639071f63cce15089f9ebe29f2f15d78908b70efa1033e47fdfaabdd",
+    "LicketyFit_IWCD/photon_scattering_native.py": "21bb806f95d391b93fe7f1df4dc4a8f5893fbc0f049035189cbbfd52d192d9a8",
+    "LicketyFit_IWCD/photon_scattering_native.cpp": "b034489cfc7b9f98935c53a44e90b628925383beca394d00add5d9fa5365aef8",
+    "LicketyFit_IWCD/photon_scattering_native_reference.cpp": "9731da77dcb2cd9c88fcef623407406923a54e009fa0615a5c09fecb5965502b",
+    "LicketyFit_IWCD/wcsim_charge_response.py": "712c32cca49aee89da4ef37cd54d7a91c0c05d14646fc6b429ad4db555eb517f",
+    "LicketyFit/mcs_mixed_scattering.py": "9a21535fe1ff7dd61345fcf721b0c545482d57312bce9991ebd2aff2a657e4d7",
+    "LicketyFit_IWCD/mcs_curved_path.py": "8d8b53610d7ffe36ccf983abe68576be952c727a7a9f55bcb7dffbe52eb9ff1b",
+    "LicketyFit_IWCD/mcs_coherent_objective.py": "24d24455b7227fd4989049b504d606907cf95fa594fc0e7f5d5d08dddf2721a4"
+  },
+  "validation_scope": "The next five files are excluded from scale calibration. They have been examined during algorithm development and are not an untouched independent test sample.",
+  "previous_PMT_sha256": "0552f069e39970cf9382a2591dff964360805eb3f537513a40fae4271209b92b",
+  "curved_response_transfer_note": "Calibration scale is unchanged. PMT source changes concern reflection timing quadrature and missing-time masking only; the charge/SPE response is unchanged. This scale is transferred to the opt-in resolved curved primary response without recalibration. Curved-response validation is reported separately; this manifest does not certify that approximation.",
+  "acceleration_transfer": {
+    "original_response_source_sha256": {
+      "LicketyFit_IWCD/Emitter.py": "dd473c043046267ab44af23befd527659727021f426b542caa08fabf9154e4e5",
+      "LicketyFit_IWCD/PMT.py": "f2098be12ec83d48164c567249fd5f22d12afe9bab05a3563c32f424cb042e93",
+      "LicketyFit_IWCD/photon_scattering_transport.py": "96e5532aa595f1e5510d316258d31cba970cd052b92267fe9af428f1d670732a",
+      "LicketyFit/particle_cherenkov_model.py": "3265a0d85106d078d4aa71c5ff0f79fa57f5f8fe9fa85275833d1a7ec526cb9b",
+      "LicketyFit/photon_scattering_physics.py": "1e1111d7fd14e690132d79567824a7fbb5faac21adf1944aba3aff87f1f3bd12",
+      "LicketyFit/wcsim_charge_response.py": "438b6da2dedc48a4caee3e7272a1d4c8390a6d8a36a67d8bc93fb708d0dde9bd",
+      "tables/E_vs_dist_cm_muon.npy": "28f39059a7bb1f0d62b45c2cd7850c055950dd8fe5674d70dbe2dbde608fa58d",
+      "tables/overall_distances_cm_muon.npy": "7f6d578fdd411a6f7260ae2767e18947b89ff5db18c0abe2d77f2ec37290ffa7"
+    },
+    "reason": "Unchanged calibration and physical response. Compound-SPE evaluation trims exactly zero coefficients only. Reflection transport uses tiled immutable coefficients and reference summation order, with a runtime compiler/CPU compatibility check and fallback. Curved-primary support culling, support-only constructor, and survival interpolation preserve the original response. Full paired event replay is documented in the acceleration report; this is not a recalibration."
+  },
+  "acceleration_release_note": "v18 candidate: resolved-support construction and allocation-free conservative receiver screening. Numerical calibration values and physics settings retained from v17. Full paired validation is supplied separately.",
+  "timing_revision": {
+    "version": "zero-support-only-r1",
+    "charge_calibration_changed": false,
+    "changes": [
+      {
+        "file": "LicketyFit_IWCD/PMT.py",
+        "previous_sha256": "d329528fd096ef24e0f7963c7b12e7cc55a6f510610ee6dbab0e3ab7d5d4ec47",
+        "sha256": "6b6235810392cdaa91f247de13edfe9bbafa4d2a265c4c03a68b043e8d8f4a5a"
+      }
+    ]
+  },
+  "extent_revision_provenance": {
+    "parent_calibration_sha256": "db3c42bca1af19ecf31032e41ecefef5782c67813183fef4f5a24538cb1497a6",
+    "parent_response_sha256": {
+      "LicketyFit_IWCD/Emitter.py": "dd81ecb797394a7ebea5dfdcf659e3ee10b51b42a17c26c9dae75805ffe0fe17",
+      "LicketyFit_IWCD/PMT.py": "6b6235810392cdaa91f247de13edfe9bbafa4d2a265c4c03a68b043e8d8f4a5a",
+      "LicketyFit_IWCD/photon_scattering_transport.py": "96e5532aa595f1e5510d316258d31cba970cd052b92267fe9af428f1d670732a",
+      "LicketyFit/particle_cherenkov_model.py": "3265a0d85106d078d4aa71c5ff0f79fa57f5f8fe9fa85275833d1a7ec526cb9b",
+      "LicketyFit/photon_scattering_physics.py": "1e1111d7fd14e690132d79567824a7fbb5faac21adf1944aba3aff87f1f3bd12",
+      "LicketyFit/wcsim_charge_response.py": "438b6da2dedc48a4caee3e7272a1d4c8390a6d8a36a67d8bc93fb708d0dde9bd",
+      "tables/E_vs_dist_cm_muon.npy": "28f39059a7bb1f0d62b45c2cd7850c055950dd8fe5674d70dbe2dbde608fa58d",
+      "tables/overall_distances_cm_muon.npy": "7f6d578fdd411a6f7260ae2767e18947b89ff5db18c0abe2d77f2ec37290ffa7",
+      "LicketyFit_IWCD/iwcd_reflection_math.py": "b1e7dfe2ecb8ef9fb45c669b90500030a6ce50a7653a25c6d53aa0af06bdab37",
+      "LicketyFit_IWCD/iwcd_resolved_path.py": "3eab8c11a137cb15b1a62f2688290f641fce67b7688cfaf0558bd0bb522252d0",
+      "LicketyFit_IWCD/iwcd_receiver_culling.py": "27e72353457bb2e0f04814d0d71da6a19a8120e115ce626a83c783e717c20038",
+      "LicketyFit_IWCD/iwcd_survival_math.py": "37aada38ef2e2c7f30c278f13f77fbfee0134994a2995d9201b24f57fa2e95c9",
+      "LicketyFit_IWCD/iwcd_charge_bounds.py": "ce625eed639071f63cce15089f9ebe29f2f15d78908b70efa1033e47fdfaabdd",
+      "LicketyFit_IWCD/photon_scattering_native.py": "906954c4e4a97be5a6f367960d52a81bf3ed56ce450c64c124a48f6214b32007",
+      "LicketyFit_IWCD/photon_scattering_native.cpp": "b034489cfc7b9f98935c53a44e90b628925383beca394d00add5d9fa5365aef8",
+      "LicketyFit_IWCD/photon_scattering_native_reference.cpp": "9731da77dcb2cd9c88fcef623407406923a54e009fa0615a5c09fecb5965502b"
+    },
+    "scale_retuned": false,
+    "response_gain_retuned": false,
+    "reason": "The muon ID clipping revision retains the original absolute light yield and PMT response constants; changes outside-ID source support and range handoff, with contained/absorption regression checks required."
+  },
+  "inherited_calibration_note": "Predicted PE means, geometry and response distribution unchanged; positive convolution repairs numerical tails. Independent calibration stability must be checked before release."
+}

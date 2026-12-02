@@ -1,0 +1,32 @@
+{
+  "schema": "explicit_particle_material_range_v1",
+  "particle": "kaon",
+  "particle_mass_mev": 493.677,
+  "phase_index": 1.344,
+  "threshold_kinetic_energy_mev": 245.2203993993279,
+  "domain_mev": [
+    245.2203993993279,
+    3000.0
+  ],
+  "table_sha256": "4ffbe28200dc17da07d6aa3aede3c48d63fc34d19af7a12d5014610ace9de755",
+  "source_file": "E_vs_dist_cm_kaon.npy",
+  "source_sha256": "becccf53dcccf8777706fbbfc4e42a995dc4ecbab690145e2d96dda152f437e4",
+  "water": {
+    "density_g_cm3": 1.0,
+    "mean_excitation_energy_ev": 78.0,
+    "refractive_index_used_by_licketyfit": 1.344,
+    "sternheimer": {
+      "Cbar": 3.5017,
+      "a": 0.0912,
+      "delta0": 0.0,
+      "m": 3.4773,
+      "x0": 0.24,
+      "x1": 2.8004
+    },
+    "z_over_a_mol_g": 0.55509
+  },
+  "method": "PDG Bethe + finite-mass Tmax + Sternheimer density effect; ICRU-90/Geant4 liquid-water I=78 eV",
+  "semantics": "Electromagnetic CSDA path length in liquid water from initial kinetic energy to the n=1.344 Cherenkov threshold. Hadronic interactions, decays, energy-loss straggling, and multiple scattering are not folded into this deterministic range.",
+  "stopping_derivative": "numpy.gradient(K, R_mm, edge_order=2)",
+  "subthreshold_tail_mm": 560.7
+}
