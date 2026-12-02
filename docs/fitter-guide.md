@@ -41,7 +41,11 @@ python run_real_wcte.py run2079_hits.npz --run 2079 --limit 3 \
     --output wcte_data_first_fit
 ```
 
-Open `results.json` in the output directory to see the run settings and event records. Increase `--workers` for parallel fitting and allocate one CPU per worker. On a cluster, use a persistent cache on a filesystem accessible to the compute nodes. The shipped SLURM example runs a simulation batch. [Batch example](../examples/fit.sbatch)
+Open `results.json` in the output directory to see the run settings and event records. To scale up, allocate one CPU per worker and use a representative fit on the execution host to size the memory request. Use `--cache-directory` to choose a writable location for compiled kernels and reusable tables. [Slurm example](../examples/fit.sbatch)
+
+When a job has node-local storage, `LF_LOCAL_WALL_CACHE` can point to an existing private directory there. The IWCD workers then share staged copies of the wall tables.
+
+On CERN lxplus, start with a small interactive fit in a Python 3.11 environment. Submit larger samples through HTCondor using the same runner commands, and run the environment check on the execution host. [CERN Batch Service quickstart](https://batchdocs.web.cern.ch/local/quick.html)
 
 ## Prepare event data and calibration
 

@@ -22,9 +22,8 @@ def main(argv=None):
     parser.add_argument("--exact-source", action="store_true", help="Solve IWCD source closures directly")
     parser.add_argument("--geometry", choices=["design", "est"], help="WCTE PMT placement; default design")
     args = parser.parse_args(argv)
-    # The supplied Fir fitter is measured with one numerical thread per worker. Set this before NumPy/Numba import: many
-    # tiny parallel regions otherwise cost more than their arithmetic. Parallelize separate events in separate processes
-    # when processing a cohort.
+    # Set one numerical thread before importing NumPy or Numba to avoid thread overhead in small kernels.
+    # Use separate processes to fit events in parallel.
     for name in (
         "OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS", "NUMBA_NUM_THREADS", "BLIS_NUM_THREADS",
         "VECLIB_MAXIMUM_THREADS"

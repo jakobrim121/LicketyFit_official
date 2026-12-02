@@ -152,13 +152,9 @@ class CurvedReflection:
         self.optics = optics
         self.grouped = optics.reference[True].reflection.transfer
         self.fine = {}
-        native = Path(__file__).resolve().parents[2] / "numerics/native"
-        library = optics.compiler.load(native / "wall_charge.cpp")
-        if library is None:
-            raise RuntimeError("Sparse wall transport requires the Fir native runtime")
-        self.transport = library.lf_sparse_wall_charge
-        self.transport.restype = ctypes.c_int
-        self.transport.argtypes = [ctypes.c_int] * 3 + [ctypes.c_void_p] * 6
+        self.transport = optics.compiler.function(
+            "wall_charge.cpp", [ctypes.c_int] * 3 + [ctypes.c_void_p] * 6, symbol="lf_sparse_wall_charge"
+        )
 
     def fine_geometry(self, factor):
         """Cache immutable float64 receiving matrices by their physical inputs.
@@ -244,9 +240,8 @@ class CurvedReflection:
                 except BaseException:
                     shutil.rmtree(temporary, ignore_errors=True)
                     raise
-        # Slurm's temporary directory is local to this allocation. All fit workers can share its page cache without
-        # repeatedly reading the network filesystem. The files contain detector geometry only.
-        local_root = os.environ.get("SLURM_TMPDIR")
+        # Workers can share the page cache when wall tables are staged on local storage.
+        local_root = os.environ.get("LF_LOCAL_WALL_CACHE")
         if profile.name == "IWCD" and local_root:
             local_cache = Path(local_root) / "licketyfit_wall"
             local_cache.mkdir(exist_ok=True)

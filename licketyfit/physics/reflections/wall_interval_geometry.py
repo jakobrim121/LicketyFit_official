@@ -28,8 +28,7 @@ def wall_segment(k, s, pos, tan, ft, tof, cov, norm):
     t0 = 0.5 * (tof[k] + tof[k + 1])
     return ds, px, py, pz, tx, ty, tz, xx, xt, tt, c0, t0
 
-# Keep rejection branches in the caller: merging zero-filled return tuples
-# prevents LLVM from optimizing this hot loop on Fir, despite equal values.
+# Keep rejection branches in the caller so LLVM can optimize the hot loop.
 @njit(cache=True, inline="always")
 def wall_endpoint_support(j, k, x, pos, tan, cone, ds, xx, xt, tt, sigma_cut):
     """Endpoint cone residuals and their conservative Gaussian-tail support."""

@@ -22,6 +22,12 @@ The source tree includes the detector layouts, response tables and IWCD
 seeder weights. Supply your own event data. The first fit on a CPU and
 compiler combination builds and caches the native kernels.
 
+On CERN lxplus, select a Python 3.11 environment and start with a small
+interactive fit. For larger samples, submit the same runner through HTCondor.
+Run ``python check_environment.py`` in the environment and on the host that
+will execute the fit. See the
+`CERN Batch Service quickstart <https://batchdocs.web.cern.ch/local/quick.html>`_.
+
 For collaboration WCTE ROOT input, initialize the pinned ``analysis_tools``
 submodule. The `submodule setup guide <SUBMODULE_SETUP.md>`_ also describes
 the pinned WCTE Geometry checkout and the event display.
@@ -29,21 +35,25 @@ the pinned WCTE Geometry checkout and the event display.
 Running fits
 ------------
 
-The editable runners also accept command-line paths and overrides::
+The editable runners also accept command-line paths and overrides. Start with
+three events and one CPU worker::
 
-    python run_wcsim_iwcd.py iwcd_digits.npz --output fits_iwcd --workers 8
-    python run_wcsim_wcte.py wcte_digits.npz --output fits_wcte --workers 8
-    python run_wcsim_wcte.py wcte_digits.npz --absolute-yield --output fits_wcte_absolute
-    python run_real_wcte.py run2079_observations.npz --output fits_run2079
-    python run_real_wcte.py --root /path/to/run2079.root --run 2079 --limit 100
-    python run_real_iwcd.py iwcd_digits.npz --calibration iwcd_calibration.json
+    python run_wcsim_iwcd.py iwcd_digits.npz --limit 3 --output fits_iwcd
+    python run_wcsim_wcte.py wcte_digits.npz --limit 3 --output fits_wcte
+    python run_wcsim_wcte.py wcte_digits.npz --absolute-yield --limit 3 --output fits_wcte_absolute
+    python run_real_wcte.py run2079_observations.npz --limit 3 --output fits_run2079
+    python run_real_wcte.py --root /path/to/run2079.root --run 2079 --limit 3
+    python run_real_iwcd.py iwcd_digits.npz --calibration iwcd_calibration.json --limit 3
 
 Use ``--start`` and ``--limit`` for a range or ``--events 0 5 23`` for individual
-zero-based indices. Each run writes to a new results directory. Assign one
-CPU per worker and budget about 18 GiB per IWCD worker or 14 GiB per WCTE
-worker for the Fir settings. For speed measurements, use several hundred
-events per worker and report whether the cache was warm. The
-``examples/fit.sbatch`` template shows a simulation batch.
+zero-based indices. Each run writes to a new results directory. When increasing
+``--workers``, allocate one CPU per worker and size memory from a representative
+run on the execution host. Use ``--cache-directory`` to choose a writable location
+for compiled kernels and reusable tables. If a job has node-local storage,
+set ``LF_LOCAL_WALL_CACHE`` to an existing private directory there to stage
+IWCD wall tables for its workers.
+
+For Slurm sites, see the `example job <examples/fit.sbatch>`_.
 
 Simulation inputs
 -----------------

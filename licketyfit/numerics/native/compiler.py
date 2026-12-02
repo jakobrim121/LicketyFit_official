@@ -2,8 +2,7 @@
 
 Native binaries are local cache files, never portable package assets. Their cache identity includes source, compiler,
 flags, CPU features and platform. A missing compiler or unsupported CPU is recorded for the caller. Some diagnostic
-components retain scalar fallbacks. The production primary and electron backends require these kernels, as does the
-supplied Fir package.
+components retain scalar fallbacks. The production primary and electron backends require the native kernels.
 """
 
 from __future__ import annotations
